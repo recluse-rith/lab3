@@ -3,38 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab 3: Responsive Course Grid</title>
-    <meta name="description" content="A student project demonstrating responsive web design and CSS grids.">
+    <title>My Portfolio | Web Development Lab 3</title>
+    <meta name="description" content="Learning responsive web design using CSS Grid and Flexbox.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar">
+    <header class="navbar">
         <div class="logo">MyWebsite</div>
         <ul class="links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html">Courses</a></li>
-            <li><a href="index.html">Contact</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#footer">Contact</a></li>
         </ul>
-    </nav>
-    <main>
-        <h1>Our Courses</h1>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Master Web Development</h1>
+        <p>Build beautiful, responsive websites from scratch.</p>
+    </section>
+
+    <main id="courses">
+        <h2 class="section-title">Our Courses</h2>
         <div class="grid">
             <div class="card">
-                <img src="web-design.jpeg" alt="Web Design Course">
+                <img src="web-design.jpeg" alt="Web Design">
                 <div class="info">
                     <h3>Web Design</h3>
                     <p>Learn HTML and CSS basics</p>
                 </div>
             </div>
             <div class="card">
-                <img src="java.png" alt="JavaScript Course">
+                <img src="java.png" alt="JavaScript">
                 <div class="info">
                     <h3>JavaScript</h3>
                     <p>Make your website interactive</p>
                 </div>
             </div>
             <div class="card">
-                <img src="res-ui.png" alt="Responsive UI Course">
+                <img src="res-ui.png" alt="Responsive UI">
                 <div class="info">
                     <h3>Responsive UI</h3>
                     <p>Build mobile-friendly layouts</p>
@@ -42,5 +48,9 @@
             </div>
         </div>
     </main>
+
+    <footer id="footer">
+        <p>&copy; 2026 MyWebsite Project. Built for Web Development Lab.</p>
+    </footer>
 </body>
 </html>
